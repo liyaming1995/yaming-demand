@@ -62,4 +62,4 @@ Skill 会自动触发，从多个平台采集真实用户反馈，输出评分�
 ## 关于
 
 这个 Skill 是 [@亚明](https://www.douyin.com/user/MS4wLjABAAAA6iwoyCoFJ_R9OQa_OsxbH2x83sStxqTteZwvXy3SopH1mITwSSVOBevvm1cS6g2y) 在做 AI 项目的过程中总结出来的方法论。  
-更多内容在抖音搜「亚明要创业」。
+更多内容在抖音搜「亚明的思考笔记」。
